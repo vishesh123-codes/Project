@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "Phone API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Process phone file",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "sample_phones.csv"
+            },
+            {
+              "key": "column",
+              "type": "text",
+              "value": "phone"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/process-phonefile/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "process-phonefile",
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}
